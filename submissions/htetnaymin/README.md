@@ -1,0 +1,1 @@
+I put the template that was included in the guide. The sections are short bio, what I am learning right now, what I am working on, how to reach me, and a little about me. Those are the original sections included in the template. Since those sections are general toipcs for introductions, I added those sections. 
