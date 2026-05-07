@@ -1,0 +1,1 @@
+I created a Github profile to README talking about myself. In the profile I included what I am currently learning like the languages and concepts. I also mentioned something I am working on what I plan on doing in the future. I added my contact info, email and linkedln. In the end of the profile I gave a little fun fact about me.
