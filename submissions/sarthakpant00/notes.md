@@ -1,0 +1,1 @@
+I added my learning goals, contact info, and a short intro to make my profile look professional for recruiters.
